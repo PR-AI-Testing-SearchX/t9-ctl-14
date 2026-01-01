@@ -1,0 +1,41 @@
+[package]
+name = "nebula-engine"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+description = "Workflow execution engine for Nebula"
+license.workspace = true
+repository.workspace = true
+
+[features]
+default = []
+
+[dependencies]
+nebula-core = { path = "../core" }
+nebula-error = { workspace = true }
+nebula-action = { path = "../action" }
+nebula-expression = { path = "../expression" }
+nebula-plugin = { path = "../plugin" }
+nebula-workflow = { path = "../workflow" }
+nebula-execution = { path = "../execution" }
+nebula-resource = { path = "../resource" }
+nebula-runtime = { path = "../runtime" }
+nebula-storage = { path = "../storage" }
+nebula-metrics = { path = "../metrics" }
+nebula-telemetry = { path = "../telemetry" }
+
+async-trait = { workspace = true }
+tokio = { workspace = true }
+tokio-util = { workspace = true }
+dashmap = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+nebula-metrics = { path = "../metrics" }
+chrono = { workspace = true }
+
+[lib]
+doctest = false

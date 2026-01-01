@@ -1,0 +1,2 @@
+# Normalize line endings to LF (no CRLF in repo)
+* text=auto eol=lf

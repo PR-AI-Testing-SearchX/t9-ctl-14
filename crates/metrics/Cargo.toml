@@ -1,0 +1,19 @@
+[package]
+name = "nebula-metrics"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+keywords.workspace = true
+authors.workspace = true
+description = "Unified metric naming and export adapters for the Nebula workflow engine"
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+documentation.workspace = true
+
+[dependencies]
+nebula-eventbus = { path = "../eventbus" }
+nebula-telemetry = { path = "../telemetry" }
+
+[dev-dependencies]
+tracing = { workspace = true }

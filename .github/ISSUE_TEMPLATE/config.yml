@@ -1,0 +1,12 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 GitHub Discussions
+    url: https://github.com/vanyastaff/nebula/discussions
+    about: Ask questions and discuss ideas with the community
+  - name: 📖 Documentation
+    url: https://github.com/vanyastaff/nebula/blob/main/README.md
+    about: Read the project documentation and guides
+  - name: 🏗️ Architecture
+    url: https://github.com/vanyastaff/nebula/blob/main/vision/ARCHITECTURE.md
+    about: Learn about the system architecture and design
+
