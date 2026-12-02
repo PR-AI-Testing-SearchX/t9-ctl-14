@@ -1665,9 +1665,9 @@ dependencies = [
 
 [[package]]
 name = "domain-key"
-version = "0.4.2"
+version = "0.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7078a975cf2c2c8ce0f6c445cc770a9eba7fde2d6e4a304873168a55f5a43ff8"
+checksum = "be8ffda3d8615d8e9c50535e08416d6d02571ea66ad4fa44b677aba80b0d1522"
 dependencies = [
  "serde",
  "smartstring",
